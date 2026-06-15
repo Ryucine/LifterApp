@@ -38,7 +38,5 @@ src/lifter/
 ## Ideas for next steps
 
 - Personal-record highlights and a progress chart per exercise.
-- Edit / delete existing sets.
-- A dropdown of previously-used exercise names.
 - Graduate storage to SQLite (swap out `WorkoutRepository`, keep the model).
 ```
