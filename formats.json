@@ -1,0 +1,63 @@
+[
+  {
+    "name": "Push Workout 1 (월)",
+    "lifts": [
+      {"exercise": "Barbell Bench Press", "sets": 3},
+      {"exercise": "Incline Dumbbell Bench Press", "sets": 2},
+      {"exercise": "Machine Lateral Raise", "sets": 2},
+      {"exercise": "Cable Fly", "sets": 2},
+      {"exercise": "Lying Tricep Extensions", "sets": 2}
+    ]
+  },
+  {
+    "name": "Pull Workout 1 (화)",
+    "lifts": [
+      {"exercise": "Assisted Pull-Ups", "sets": 3},
+      {"exercise": "Seated Rows", "sets": 2},
+      {"exercise": "Lat Pullovers", "sets": 2},
+      {"exercise": "Reverse Pec Deck Flies", "sets": 2},
+      {"exercise": "Machine Preacher Curls", "sets": 2},
+      {"exercise": "Hammer Curls", "sets": 2}
+    ]
+  },
+  {
+    "name": "Leg Workout 1 (수)",
+    "lifts": [
+      {"exercise": "Barbell Back Squats", "sets": 3},
+      {"exercise": "Romanian Deadlifts", "sets": 2},
+      {"exercise": "Leg Extensions", "sets": 2},
+      {"exercise": "Leg Curls", "sets": 2},
+      {"exercise": "Decline Crunches", "sets": 2}
+    ]
+  },
+  {
+    "name": "Push Workout 2 (목)",
+    "lifts": [
+      {"exercise": "Overhead Press", "sets": 3},
+      {"exercise": "Incline Dumbbell Bench Press", "sets": 2},
+      {"exercise": "Dumbbell Lateral Raise", "sets": 2},
+      {"exercise": "Pec Deck Fly", "sets": 2},
+      {"exercise": "Overhead Tricep Extensions", "sets": 2}
+    ]
+  },
+  {
+    "name": "Pull Workout 2 (금)",
+    "lifts": [
+      {"exercise": "Chest Supported T-Bar Rows", "sets": 3},
+      {"exercise": "Cable Rows", "sets": 2},
+      {"exercise": "Lat Pulldowns", "sets": 2},
+      {"exercise": "Bayesian Cable Curls", "sets": 2},
+      {"exercise": "Cable Rear Delt Flies", "sets": 2}
+    ]
+  },
+  {
+    "name": "Leg Workout 2 (토)",
+    "lifts": [
+      {"exercise": "Deadlifts", "sets": 3},
+      {"exercise": "Leg Presses", "sets": 2},
+      {"exercise": "Hip Abductions", "sets": 2},
+      {"exercise": "Hip Adductions", "sets": 2},
+      {"exercise": "Decline Leg Raises", "sets": 2}
+    ]
+  }
+]

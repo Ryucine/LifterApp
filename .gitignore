@@ -1,0 +1,15 @@
+# build output
+out/
+*.class
+lifter.jar
+
+# editor / OS noise
+.idea/
+.vscode/
+*.iml
+Thumbs.db
+.DS_Store
+
+# personal logs — uncomment if you'd rather not publish your own data
+# workouts.json
+# measurements.json
